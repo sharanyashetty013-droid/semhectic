@@ -60,18 +60,7 @@ On phones, drag in the bottom-left corner to move. Peek and pause are at the top
 
 React 19, TypeScript, Vite, Tailwind CSS, HTML5 Canvas, Web Audio API, Express, and the Gemini API for some campus flavour text (with built-in fallbacks).
 
-## Run it locally
-
-```bash
-git clone https://github.com/sharanyashetty013-droid/semhectic.git
-cd semhectic
-npm install
-npm run dev
-```
-
-Open http://localhost:3000
-
-A Gemini API key is optional. To use one, copy `.env.example` to `.env` and set `GEMINI_API_KEY`.
+**[Play it here](https://semhectic.vercel.app)**
 
 ## Author
 
